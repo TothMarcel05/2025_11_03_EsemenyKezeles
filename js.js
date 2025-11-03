@@ -10,3 +10,9 @@ function szinvaltas() {
   var element = document.getElementById("hatter");
   element.classList.toggle("hatterszin");
 } 
+
+object.addEventListener("keydown", search);
+function search()
+{
+    document.getElementById("bekezdes3").innerHTML = "Szia! Kattintottál a gombra.";
+}
