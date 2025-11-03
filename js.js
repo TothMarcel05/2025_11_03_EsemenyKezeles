@@ -14,5 +14,16 @@ function szinvaltas() {
 object.addEventListener("keydown", search);
 function search()
 {
-    document.getElementById("bekezdes3").innerHTML = "Szia! Kattintottál a gombra.";
+    document.getElementById("bekezdes3").innerHTML = search1;
+}
+
+
+function kereso(event) {
+if (event.key === 'Enter') {
+    document.getElementById('bekezdes3').innerHTML = document.getElementById('search').value;
+}
+
+else if (event.key === 'Escape') {
+    document.getElementById('bekezdes3').innerHTML = '';
+}
 }
